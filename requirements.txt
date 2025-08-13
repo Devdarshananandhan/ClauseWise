@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+google-genai
+requests
+pypdf
+aiohttp
+aioredis
+asyncio-throttle
+aiofiles
